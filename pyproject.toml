@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plantdb"
+version = "2.0.0"
+description = "Plant collection database (JSON) with DNA transcription/translation and amino-acid analysis"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Alba Pintado Rodrigo"}]
+requires-python = ">=3.9"
+dependencies = ["biopython>=1.80", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+plantdb = "plantdb.cli:main"
+
+[tool.setuptools]
+packages = ["plantdb"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["docs/original"]
+
+[tool.ruff.lint]
+ignore = ["E702"]

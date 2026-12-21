@@ -1,0 +1,10 @@
+name: plantdb
+channels: [conda-forge]
+dependencies:
+  - python>=3.9
+  - biopython
+  - matplotlib
+  - pytest
+  - pip
+  - pip:
+      - -e .
