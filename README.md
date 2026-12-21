@@ -1,7 +1,7 @@
 # 🌿 plantDB
 
 [![CI](https://github.com/alba-pintado/plantDB/actions/workflows/ci.yml/badge.svg)](https://github.com/alba-pintado/plantDB/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB.svg?logo=python&logoColor=white)](pyproject.toml)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB.svg?logo=python&logoColor=white)](pyproject.toml)
 [![Biopython](https://img.shields.io/badge/Biopython-Seq-EC6C97.svg)](https://biopython.org)
 [![tests](https://img.shields.io/badge/tests-30%20passing-2A9D8F.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

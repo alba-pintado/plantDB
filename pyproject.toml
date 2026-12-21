@@ -9,7 +9,7 @@ description = "Plant collection database (JSON) with DNA transcription/translati
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Alba Pintado Rodrigo"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["biopython>=1.80", "matplotlib>=3.5"]
 
 [project.optional-dependencies]
