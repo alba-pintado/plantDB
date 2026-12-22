@@ -1,5 +1,7 @@
 # 🌿 plantDB
 
+<p align="center"><img src="docs/banner.png" alt="Project banner" width="100%"></p>
+
 [![CI](https://github.com/alba-pintado/plantDB/actions/workflows/ci.yml/badge.svg)](https://github.com/alba-pintado/plantDB/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB.svg?logo=python&logoColor=white)](pyproject.toml)
 [![Biopython](https://img.shields.io/badge/Biopython-Seq-EC6C97.svg)](https://biopython.org)
