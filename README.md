@@ -1,4 +1,4 @@
-# 🌿 plantDB
+# plantDB
 
 <p align="center"><img src="docs/banner.png" alt="Project banner" width="100%"></p>
 
@@ -10,7 +10,7 @@
 
 **A small database for a botanical lab's plant collection**, built from scratch in Python: store species with their size, habitat and the Spanish provinces where they grow, search them in several ways and analyse each species' DNA (transcription, translation, GC content and amino-acid composition).
 
-> 🇪🇸 *Práctica final de **Programación en Python** del Máster en Bioinformática Aplicada a Medicina Personalizada y Salud (ISCIII), calificada con **10/10**, refactorizada y ampliada como proyecto de portfolio.*
+> *Práctica final de **Programación en Python** del Máster en Bioinformática Aplicada a Medicina Personalizada y Salud (ISCIII), calificada con **10/10**, refactorizada y ampliada como proyecto de portfolio.*
 
 <p align="center">
   <img src="docs/overview.svg" alt="plantDB overview" width="100%">
@@ -29,7 +29,7 @@ plantdb --db data/BBDD_plantas.json         # interactive menu
 ```
 
 ```
-🌿 plantDB · Menú principal
+plantDB · Menú principal
 
  1. Introducir / actualizar una especie
  2. Listar todas las especies
